@@ -20,7 +20,7 @@ Bounty page: https://make.fun/bounty/boost-x-daily-20261204-0800
 ## Run it
 
 ```sh
-deno run --allow-read main.ts
+node main.ts
 ```
 
 The script reads POSTS.json, checks that it lists exactly 4 valid X post links, and prints the entry summary.
